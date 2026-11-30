@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfólio de Rafael Visconcini, estudante de Engenharia de Software na UniFil.">
+    <meta name="author" content="Rafael Jeronimo Visconcini">
+    <title>Contato | Rafael Visconcini</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Poppins:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+
+    <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/style.css">
+
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+
+<header class="cabecalho">
+    <a href="index.html" class="logo">Jeronimo's<span>.dev</span></a>
+
+    <nav class="menu" aria-label="Menu principal">
+        <ul>
+            <li><a href="index.html">Início</a></li>
+            <li><a href="sobre.html">Sobre</a></li>
+            <li><a href="projetos.html">Projetos</a></li>
+            <li><a href="contato.html">Contato</a></li>
+        </ul>
+    </nav>
+
+    <div class="acoes-cabecalho">
+        <button type="button" id="botao-tema" class="botao-icone" aria-label="Alternar tema claro e escuro">☀️</button>
+        <button type="button" id="botao-menu" class="botao-icone" aria-label="Abrir menu">☰</button>
+    </div>
+</header>
+
+<main>
+
+    <section class="titulo-pagina" data-caminho="contato">
+        <h1>Vamos <span class="texto-gradiente">conversar?</span></h1>
+        <p>Quer falar sobre um projeto, estágio ou só trocar uma ideia? Me chama!</p>
+    </section>
+
+    <section class="secao" id="contato">
+        <h2 class="escondido-visual">Formas de contato</h2>
+
+        <div class="contato-conteudo">
+
+            <aside>
+                <ul class="lista-contatos">
+                    <li>
+                        <span class="icone-card" aria-hidden="true">📧</span>
+                        <div>
+                            <strong>E-mail</strong>
+                            <a href="mailto:rafael.visconcini@gmail.com">rafael.visconcini@gmail.com</a>
+                        </div>
+                    </li>
+                    <li>
+                        <span class="icone-card" aria-hidden="true">💼</span>
+                        <div>
+                            <strong>LinkedIn</strong>
+                            <a href="https://www.linkedin.com/in/rafael-visconcini-0701793b0/" target="_blank" rel="noopener">linkedin.com/in/rafael-visconcini-0701793b0</a>
+                        </div>
+                    </li>
+                    <li>
+                        <span class="icone-card" aria-hidden="true">📸</span>
+                        <div>
+                            <strong>Instagram</strong>
+                            <a href="https://www.instagram.com/visconcinirafael/" target="_blank" rel="noopener">@visconcinirafael</a>
+                        </div>
+                    </li>
+                    <li>
+                        <span class="icone-card" aria-hidden="true">🐙</span>
+                        <div>
+                            <strong>GitHub</strong>
+                            <a href="https://github.com/rafaelvisconcini" target="_blank" rel="noopener">github.com/rafaelvisconcini</a>
+                        </div>
+                    </li>
+                    <li>
+                        <span class="icone-card" aria-hidden="true">📍</span>
+                        <div>
+                            <strong>Localização</strong>
+                            <address>Londrina - PR, Brasil</address>
+                        </div>
+                    </li>
+                </ul>
+            </aside>
+
+            <form class="formulario" id="formulario-contato" novalidate>
+                <fieldset>
+                    <legend>Envie uma mensagem</legend>
+
+                    <div class="campo">
+                        <label for="nome">Nome</label>
+                        <input type="text" id="nome" name="nome" placeholder="Seu nome">
+                        <span class="mensagem-erro" id="erro-nome"></span>
+                    </div>
+
+                    <div class="campo">
+                        <label for="email">E-mail</label>
+                        <input type="email" id="email" name="email" placeholder="voce@exemplo.com">
+                        <span class="mensagem-erro" id="erro-email"></span>
+                    </div>
+
+                    <div class="campo">
+                        <label for="assunto">Assunto</label>
+                        <select id="assunto" name="assunto">
+                            <option value="">Selecione um assunto</option>
+                            <option value="projeto">Proposta de projeto</option>
+                            <option value="estagio">Oportunidade de estágio</option>
+                            <option value="outro">Outro</option>
+                        </select>
+                        <span class="mensagem-erro" id="erro-assunto"></span>
+                    </div>
+
+                    <div class="campo">
+                        <label for="mensagem">Mensagem</label>
+                        <textarea id="mensagem" name="mensagem" rows="5" maxlength="500" placeholder="Escreva sua mensagem..."></textarea>
+                        <span class="contador-caracteres" id="contador-caracteres">0 / 500 caracteres</span>
+                        <span class="mensagem-erro" id="erro-mensagem"></span>
+                    </div>
+
+                    <div class="opcao">
+                        <input type="checkbox" id="resposta" name="resposta" checked>
+                        <label for="resposta">Quero receber uma resposta por e-mail</label>
+                    </div>
+
+                    <button type="submit" class="botao">Enviar mensagem</button>
+                </fieldset>
+            </form>
+
+        </div>
+    </section>
+
+</main>
+
+<footer class="rodape">
+    <ul class="redes">
+        <li>
+            <a href="https://github.com/rafaelvisconcini" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub">
+                <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+            </a>
+        </li>
+        <li>
+            <a href="https://www.linkedin.com/in/rafael-visconcini-0701793b0/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 110-4.13 2.06 2.06 0 010 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+            </a>
+        </li>
+        <li>
+            <a href="https://www.instagram.com/visconcinirafael/" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.06.41 2.23.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.16-1.06.36-2.23.41-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.23-.41a3.72 3.72 0 01-1.38-.9 3.72 3.72 0 01-.9-1.38c-.16-.42-.36-1.06-.41-2.23C2.17 15.58 2.16 15.2 2.16 12s.01-3.58.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.06-.36 2.23-.41C8.42 2.17 8.8 2.16 12 2.16zM12 0C8.74 0 8.33.01 7.05.07 5.78.13 4.9.33 4.14.63c-.79.31-1.46.72-2.13 1.38A5.88 5.88 0 00.63 4.14C.33 4.9.13 5.78.07 7.05.01 8.33 0 8.74 0 12s.01 3.67.07 4.95c.06 1.27.26 2.15.56 2.91.31.79.72 1.46 1.38 2.13a5.88 5.88 0 002.13 1.38c.76.3 1.64.5 2.91.56C8.33 23.99 8.74 24 12 24s3.67-.01 4.95-.07c1.27-.06 2.15-.26 2.91-.56a5.88 5.88 0 002.13-1.38 5.88 5.88 0 001.38-2.13c.3-.76.5-1.64.56-2.91.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95c-.06-1.27-.26-2.15-.56-2.91a5.88 5.88 0 00-1.38-2.13A5.88 5.88 0 0019.86.63C19.1.33 18.22.13 16.95.07 15.67.01 15.26 0 12 0zm0 5.84a6.16 6.16 0 100 12.32 6.16 6.16 0 000-12.32zM12 16a4 4 0 110-8 4 4 0 010 8zm6.4-11.85a1.44 1.44 0 100 2.88 1.44 1.44 0 000-2.88z"/></svg>
+            </a>
+        </li>
+        <li>
+            <a href="mailto:rafael.visconcini@gmail.com" aria-label="Gmail" title="Gmail">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4H4a2 2 0 00-2 2v12a2 2 0 002 2h16a2 2 0 002-2V6a2 2 0 00-2-2zm0 4.2l-8 5-8-5V6l8 5 8-5v2.2z"/></svg>
+            </a>
+        </li>
+    </ul>
+
+    <nav aria-label="Menu do rodapé">
+        <ul class="rodape-menu">
+            <li><a href="index.html">Início</a></li>
+            <li><a href="sobre.html">Sobre</a></li>
+            <li><a href="projetos.html">Projetos</a></li>
+            <li><a href="contato.html">Contato</a></li>
+        </ul>
+    </nav>
+
+    <p>&copy; <span id="ano-atual">2026</span> Rafael Jeronimo Visconcini. Todos os direitos reservados.</p>
+</footer>
+
+<button type="button" id="voltar-topo" class="botao-icone" aria-label="Voltar ao topo">↑</button>
+
+</body>
+</html>
